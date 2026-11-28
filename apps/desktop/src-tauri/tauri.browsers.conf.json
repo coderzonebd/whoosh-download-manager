@@ -8,7 +8,9 @@
           "/etc/chromium/native-messaging-hosts/com.coderzonebd.whoosh.json": "installer/linux/host-chromium.json",
           "/etc/opt/edge/native-messaging-hosts/com.coderzonebd.whoosh.json": "installer/linux/host-chromium.json",
           "/usr/lib/mozilla/native-messaging-hosts/com.coderzonebd.whoosh.json": "installer/linux/host-firefox.json",
-          "/usr/share/microsoft-edge/extensions/lbcnfampnnfcbfacehkdjlggmbigpbdh.json": "installer/linux/offer-edge-lbcnfampnnfcbfacehkdjlggmbigpbdh.json"
+          "/usr/share/microsoft-edge/extensions/lbcnfampnnfcbfacehkdjlggmbigpbdh.json": "installer/linux/offer-edge-lbcnfampnnfcbfacehkdjlggmbigpbdh.json",
+          "/usr/share/google-chrome/extensions/mpcllangiikiaedbgpmadpomfdnnlejj.json": "installer/linux/offer-chromeWebStore-mpcllangiikiaedbgpmadpomfdnnlejj.json",
+          "/usr/share/chromium/extensions/mpcllangiikiaedbgpmadpomfdnnlejj.json": "installer/linux/offer-chromeWebStore-mpcllangiikiaedbgpmadpomfdnnlejj.json"
         }
       },
       "rpm": {
@@ -17,7 +19,9 @@
           "/etc/chromium/native-messaging-hosts/com.coderzonebd.whoosh.json": "installer/linux/host-chromium.json",
           "/etc/opt/edge/native-messaging-hosts/com.coderzonebd.whoosh.json": "installer/linux/host-chromium.json",
           "/usr/lib/mozilla/native-messaging-hosts/com.coderzonebd.whoosh.json": "installer/linux/host-firefox.json",
-          "/usr/share/microsoft-edge/extensions/lbcnfampnnfcbfacehkdjlggmbigpbdh.json": "installer/linux/offer-edge-lbcnfampnnfcbfacehkdjlggmbigpbdh.json"
+          "/usr/share/microsoft-edge/extensions/lbcnfampnnfcbfacehkdjlggmbigpbdh.json": "installer/linux/offer-edge-lbcnfampnnfcbfacehkdjlggmbigpbdh.json",
+          "/usr/share/google-chrome/extensions/mpcllangiikiaedbgpmadpomfdnnlejj.json": "installer/linux/offer-chromeWebStore-mpcllangiikiaedbgpmadpomfdnnlejj.json",
+          "/usr/share/chromium/extensions/mpcllangiikiaedbgpmadpomfdnnlejj.json": "installer/linux/offer-chromeWebStore-mpcllangiikiaedbgpmadpomfdnnlejj.json"
         }
       }
     }

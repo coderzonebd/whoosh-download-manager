@@ -2,6 +2,11 @@
 
 All notable changes are listed here, newest first. Versions follow [Semantic Versioning](https://semver.org); releases are cut on `pub` (see [ADR 0006](docs/adr/0006-dev-and-pub-branches.md)).
 
+## Unreleased
+
+### Browser extension
+- **The extension is on the Chrome Web Store:** https://chromewebstore.google.com/detail/mpcllangiikiaedbgpmadpomfdnnlejj. "Connect your browser" now sends Chrome, Brave and Vivaldi users there instead of the GitHub release page, and the installers offer it to Chrome and Chromium (on Windows through the browser's external-extension key; on Linux from `/usr/share/google-chrome/extensions/` and `/usr/share/chromium/extensions/`). The browser asks once before enabling it.
+
 ## 1.0.0-beta.4 (2026-11-26)
 
 The tray, the main window and the browser's prompt are native: about 20 MB in the tray instead of 220 MB. The extension is on its way to the Chrome Web Store.
