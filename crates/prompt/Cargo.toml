@@ -29,7 +29,7 @@ wdm-tray = { path = "../tray", default-features = false }
 # std widgets' text fields and lists, and AccessKit for screen readers.
 slint = { version = "1.19", default-features = false, features = ["std", "compat-1-2", "backend-winit", "renderer-software", "software-renderer-systemfonts", "software-renderer-path", "accessibility"] }
 # The folder picker, as the desktop app's dialog plugin uses it (portal on Linux).
-rfd = { version = "0.17", default-features = false, features = ["xdg-portal", "wayland", "common-controls-v6"] }
+rfd = { version = "0.18", default-features = false, features = ["xdg-portal", "wayland", "common-controls-v6"] }
 
 # Launch at login, as the app's tauri-plugin-autostart writes it.
 auto-launch = "0.6"
