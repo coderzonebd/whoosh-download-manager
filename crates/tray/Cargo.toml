@@ -24,7 +24,7 @@ default = ["app"]
 app = ["dep:notify-rust", "dep:png", "dep:tao", "dep:tokio", "dep:tray-icon", "dep:wdm-client", "dep:wdm-crash"]
 
 [dependencies]
-dirs = "6"
+dirs = "7"
 serde.workspace = true
 serde_json.workspace = true
 wdm-proto.workspace = true
