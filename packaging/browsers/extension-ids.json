@@ -9,7 +9,7 @@
   },
   "chromeWebStore": {
     "id": "mpcllangiikiaedbgpmadpomfdnnlejj",
-    "externalInstall": false
+    "externalInstall": true
   },
   "github": {
     "chromiumId": "clhjgofaikdmabdnebgcmdffdjenagfl"
