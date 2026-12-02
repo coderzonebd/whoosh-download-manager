@@ -2,9 +2,19 @@
 
 All notable changes are listed here, newest first. Versions follow [Semantic Versioning](https://semver.org); releases are cut on `pub` (see [ADR 0006](docs/adr/0006-dev-and-pub-branches.md)).
 
-## Unreleased
+## 1.0.0-beta.5 (2026-12-02)
+
+A tidier main window, and the extension on the Chrome Web Store.
+
+### The main window
+- **One look across the window.** The yellow button is the web's pill again; buttons with only an icon are square; checkboxes follow the app's colours (the system ones lost their label colour after switching theme); Settings, History and "Connect your browser" share one header and one column; "Clear history?" dims the whole window like "Remove?".
+- **The library:** categories and queues have their icons, so labels line up; "Connect your browser", History and Settings stay at the bottom while the rest scrolls; a label too long for the sidebar (Bangla "Connect your browser") takes a second line instead of being cut short.
+- **The details:** names wrap between words, and only long paths and addresses break anywhere; the × sits in the title row. Between 900 and 1200 px, where the details open over the list, Speed and Time left make way for the name. Completed downloads show a full bar; in Arabic the percentage sits at the far end.
+- **"Connect your browser"** shows a browser's link error on its own card, with Check again and Done at the top.
+- **The download dialog:** a line above its buttons, even margins, and the progress facts in two aligned columns.
 
 ### Browser extension
+- **Publishing a release submits the extension to the Chrome Web Store too,** as it does to Firefox Add-ons and Edge Add-ons (API v2, a service account; `.github/scripts/cws-submit.mjs`). A version still waiting for review is withdrawn first, so the newest one is reviewed.
 - **The extension is on the Chrome Web Store:** https://chromewebstore.google.com/detail/mpcllangiikiaedbgpmadpomfdnnlejj. "Connect your browser" now sends Chrome, Brave and Vivaldi users there instead of the GitHub release page, and the installers offer it to Chrome and Chromium (on Windows through the browser's external-extension key; on Linux from `/usr/share/google-chrome/extensions/` and `/usr/share/chromium/extensions/`). The browser asks once before enabling it.
 
 ## 1.0.0-beta.4 (2026-11-26)
