@@ -1,18 +1,18 @@
 # WDM usage numbers
 
-Updated 2026-12-05 by `.github/workflows/usage-stats.yml`. Nothing here identifies a person: downloads are GitHub's counters, and active copies are counted from update checks without IP addresses or IDs (docs/privacy.md).
+Updated 2026-12-06 by `.github/workflows/usage-stats.yml`. Nothing here identifies a person: downloads are GitHub's counters, and active copies are counted from update checks without IP addresses or IDs (docs/privacy.md).
 
 ## Downloads (all releases)
 
-**138** files downloaded from the releases page. Windows and Linux in-app updates download the installer too, so these include updates.
+**156** files downloaded from the releases page. Windows and Linux in-app updates download the installer too, so these include updates.
 
 | Platform | Downloads |
 |---|---:|
-| windows | 45 |
-| linux | 40 |
-| android | 33 |
-| macos | 11 |
-| chromium | 9 |
+| windows | 51 |
+| linux | 48 |
+| android | 34 |
+| macos | 13 |
+| chromium | 10 |
 
 ## Desktop copies in use
 
@@ -20,6 +20,8 @@ The desktop app checks for updates once a day, so update checks per day are clos
 
 | Day (UTC) | Update checks |
 |---|---:|
+| 2026-12-06 | 1 |
+| 2026-12-05 | 2 |
 | 2026-12-04 | 3 |
 | 2026-12-03 | 2 |
 | 2026-12-02 | 2 |
