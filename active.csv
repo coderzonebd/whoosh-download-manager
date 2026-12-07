@@ -1,5 +1,6 @@
 date,target,arch,version,checks
-2026-12-06,windows,x86_64,1.0.0-beta.4,1
+2026-12-07,windows,x86_64,1.0.0-beta.4,1
+2026-12-06,windows,x86_64,1.0.0-beta.4,2
 2026-12-05,darwin,aarch64,1.0.0-beta.4,1
 2026-12-05,linux,x86_64,1.0.0-beta.4,1
 2026-12-04,linux,x86_64,1.0.0-beta.4,1
