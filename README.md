@@ -1,16 +1,16 @@
 # WDM usage numbers
 
-Updated 2026-12-29 by `.github/workflows/usage-stats.yml`. Nothing here identifies a person: downloads are GitHub's counters, and active copies are counted from update checks without IP addresses or IDs (docs/privacy.md).
+Updated 2026-12-30 by `.github/workflows/usage-stats.yml`. Nothing here identifies a person: downloads are GitHub's counters, and active copies are counted from update checks without IP addresses or IDs (docs/privacy.md).
 
 ## Downloads (all releases)
 
-**186** files downloaded from the releases page. Windows and Linux in-app updates download the installer too, so these include updates.
+**187** files downloaded from the releases page. Windows and Linux in-app updates download the installer too, so these include updates.
 
 | Platform | Downloads |
 |---|---:|
 | windows | 64 |
 | linux | 56 |
-| android | 41 |
+| android | 42 |
 | macos | 15 |
 | chromium | 10 |
 
@@ -20,7 +20,8 @@ The desktop app checks for updates once a day, so update checks per day are clos
 
 | Day (UTC) | Update checks |
 |---|---:|
-| 2026-12-29 | 1 |
+| 2026-12-30 | 1 |
+| 2026-12-29 | 2 |
 | 2026-12-28 | 1 |
 | 2026-12-27 | 2 |
 | 2026-12-26 | 3 |
@@ -49,6 +50,5 @@ The desktop app checks for updates once a day, so update checks per day are clos
 | 2026-12-01 | 4 |
 | 2026-11-30 | 3 |
 | 2026-11-29 | 2 |
-| 2026-11-28 | 2 |
 
 Raw data: [`downloads.csv`](downloads.csv), [`active.csv`](active.csv).
