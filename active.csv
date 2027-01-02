@@ -1,4 +1,7 @@
 date,target,arch,version,checks
+2027-01-02,windows,x86_64,1.0.0-beta.5,1
+2027-01-01,linux,x86_64,1.0.0-beta.5,1
+2027-01-01,windows,x86_64,1.0.0-beta.5,1
 2026-12-31,linux,x86_64,1.0.0-beta.5,1
 2026-12-31,windows,x86_64,1.0.0-beta.5,1
 2026-12-30,windows,x86_64,1.0.0-beta.5,2
